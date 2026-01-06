@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>kavinraj</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <nav class="nav">
+            <a href="index.html" class="nav-link active">about</a>
+            <span class="separator">/</span>
+            <a href="blog.html" class="nav-link">blog</a>
+            <div class="age-counter" id="age-counter">19.00000000</div>
+        </nav>
+
+        <main class="content">
+            <header class="header">
+                <div class="terminal-info">
+                    <div class="terminal-line">
+                        <span class="prompt">$</span> <span class="command" id="cmd-whoami"></span>
+                    </div>
+                    <div class="output" id="output-whoami"></div>
+                    <div class="terminal-line">
+                        <span class="prompt">$</span> <span class="command" id="cmd-cat"></span>
+                    </div>
+                </div>
+            </header>
+
+            <section class="section">
+                <div class="section-header">
+                    <span class="prompt">$</span>
+                    <h2 class="section-title" id="title-about"></h2>
+                </div>
+                <div class="text-content">
+                    <p class="code-comment" id="comment-hello"></p>
+                    <p id="text-about1"></p>
+                    <p class="code-comment" id="comment-exploring"></p>
+                    <p id="text-about2"></p>
+                </div>
+            </section>
+
+            <section class="section">
+                <div class="section-header">
+                    <span class="prompt">$</span>
+                    <h2 class="section-title" id="title-focus"></h2>
+                </div>
+                <ul class="list">
+                    <li id="focus-item1"></li>
+                    <li id="focus-item2"></li>
+                    <li id="focus-item3"></li>
+                    <li id="focus-item4"></li>
+                    <li id="focus-item5"></li>
+                </ul>
+            </section>
+
+            <section class="section">
+                <div class="section-header">
+                    <span class="prompt">$</span>
+                    <h2 class="section-title" id="title-contact"></h2>
+                </div>
+                <div class="text-content">
+                    <p id="text-contact"></p>
+                    <div class="links" id="links-contact" style="display: none;">
+                        <span class="prompt">$</span> <a href="https://github.com/krkavinraj" class="link" target="_blank">github</a>
+                        <span class="separator">/</span>
+                        <a href="https://twitter.com/kavinrajkr" class="link" target="_blank">twitter</a>
+                        <span class="separator">/</span>
+                        <a href="https://linkedin.com/in/yourusername" class="link" target="_blank">linkedin</a>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="footer">
+            <div class="footer-content">
+                <div class="footer-line">
+                    <span class="prompt">$</span> <span class="command">echo "curiosity makes you immortal"</span>
+                </div>
+                <div class="footer-output">
+                    <span class="typing-text" id="typing-text"></span><span class="cursor-blink" id="footer-cursor">_</span>
+                </div>
+            </div>
+        </footer>
+    </div>
+    <script src="age.js"></script>
+    <script src="typing.js"></script>
+</body>
+</html>
+
